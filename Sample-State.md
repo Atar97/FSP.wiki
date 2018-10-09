@@ -6,12 +6,12 @@
       id: 1
     }
     errors: {
-      session_errors: ['Invalid Credentials'],
-      user_errors: [],
-      route_errors: [],
-      workout_errors: [],
-      friend_errors: [],
-      comment_errors: []
+      sessionErrors: ['Invalid Credentials'],
+      userErrors: [],
+      routeErrors: [],
+      workoutErrors: [],
+      friendErrors: [],
+      commentErrors: []
     }
     ui: {
       loading_map: true
