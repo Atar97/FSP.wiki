@@ -62,5 +62,22 @@
 
 - index on `friend2_id`
 - index on `[friend1_id, friend2_id], unique: true`
-- `friend2_id` references users
-- `friend1_id` references users
+- `friend2_id` references `users`
+- `friend1_id` references `users`
+
+## `comments`
+
+| column name   | data type | details                        |
+| :-------------|:--------- | :-------------------------------------|
+| `id`            | integer   | not null, primary key               |
+| `commentable_id`    | integer   | not null, indexed, foreign key  |
+| `user_id`       | integer   | not null, indexed, foreign key  |
+| `commentable_type`    | string   | not null, indexed, foreign key |
+| `body`       | string   | not null                              |
+| `created_at`	  | datetime  | not null                       |
+| `updated_at`	  | datetime  | not null                       |
+
+- index on `commentable_id`
+- index on `user_id`
+- `user_id` references `users`
+- `commentable_id` references `routes` or `workouts`
