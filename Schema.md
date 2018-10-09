@@ -75,8 +75,8 @@
 | `id`            | integer   | not null, primary key               |
 | `commentable_id`    | integer   | not null, indexed, foreign key  |
 | `user_id`       | integer   | not null, indexed, foreign key  |
-| `commentable_type`    | string   | not null, indexed, foreign key |
-| `body`       | string   | not null                              |
+| `commentable_type`    | string   | not null |
+| `body`       | text   | not null                              |
 | `created_at`	  | datetime  | not null                       |
 | `updated_at`	  | datetime  | not null                       |
 
