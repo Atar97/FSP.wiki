@@ -23,7 +23,7 @@
 - `/workouts/create`
   - `WorkoutForm`
 
-- `/workouts/:workout_id`
+- `/workouts/:workoutId`
   - `WorkoutDetail`
   - `RouteDetail`
 
@@ -34,8 +34,8 @@
   - `MapView`
   - `WorkoutCreationSidebar`
 
-- `/routes/:user_id`
+- `/routes/:userId`
   - `RoutesIndex`
 
-- `/routes/:route_id`
+- `/routes/:routeId`
   - `RoutesDetail`
