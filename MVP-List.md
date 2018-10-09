@@ -25,9 +25,9 @@
   - Users can comment on both routes and workouts
   - Users can delete comments
 
-## 6. Full Routes Index Page (10/17/18 2 days)
+## 6. Routes Search (10/17/18 2 days)
   - Users can search routes based on location
 
-## 7. Finish Seed Data and Styling (10/18/18 1 day)
+## 7. Hosting on Heroku (10/18/18 1 day)
 
 ## 8. Production README (10/19/18 .5 days)
