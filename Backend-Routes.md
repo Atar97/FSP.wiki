@@ -14,17 +14,18 @@
 
 ## `routes`
 - `GET /api/routes` -all routes for route index page
-- `GET /api/routes/:id` -route show page
+- `GET /api/:user_id/routes` -all routes for the current user
+ `GET /api/routes/:id` -route show page
 - `POST /api/routes` -create a route
 - `DELETE /api/routes/:id` -delete a route
 - `PATCH /api/routes/:id` -update a route
 
 ## `workouts`
 - `GET /api/:user_id/workouts` -all workouts for route index page
-- `GET /api/:user_id/workouts/:id` -workout show page
+- `GET /api/workouts/:id` -workout show page
 - `POST /api/:user_id/workouts` -create a workout
-- `DELETE /api/:user_id/workouts/:id` -delete a workout
-- `PATCH /api/:user_id/workouts/:id` -update a workout
+- `DELETE /api/workouts/:id` -delete a workout
+- `PATCH /api/workouts/:id` -update a workout
 
 ## `friends`
 - `GET /api/friends/` -grab all the friends
