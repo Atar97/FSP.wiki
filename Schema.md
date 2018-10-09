@@ -13,9 +13,11 @@
 | `session_token` |	string	  | not null, indexed, unique |
 | `created_at`	  | datetime  | not null                  |
 | `updated_at`	  | datetime  | not null                  |
-| `location`      | string    |         -                 |
+| `city`          | string    |                           |
+| `state`         | string    |           -               |
 
 - index on `email, unique: true`
+- `state` will be allowed to be null or in the 50
 
 ## `Routes`
 
