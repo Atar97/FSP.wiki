@@ -5,6 +5,8 @@
 
 ## `users`
 - `POST /api/users`
+- `GET /api/users/:id` get all the info for a certain user
+- `GET /api/users` get the lname, fname for all users in the db
 
 ## `session`
 - `POST /api/session` -login
@@ -19,10 +21,10 @@
 
 ## `workouts`
 - `GET /api/:user_id/workouts` -all workouts for route index page
-- `GET /api/:user_id/workouts/:id` -route show page
-- `POST /api/:user_id/workouts` -create a route
-- `DELETE /api/:user_id/workouts/:id` -delete a route
-- `PATCH /api/:user_id/workouts/:id` -update a route
+- `GET /api/:user_id/workouts/:id` -workout show page
+- `POST /api/:user_id/workouts` -create a workout
+- `DELETE /api/:user_id/workouts/:id` -delete a workout
+- `PATCH /api/:user_id/workouts/:id` -update a workout
 
 ## `friends`
 - `GET /api/friends/` -grab all the friends
@@ -31,8 +33,5 @@
 
 ## `comments`
 - `GET /api/:commentable_id/comments/` -grab all the comments for a route or workout
-- `POST /api/:commentable_id/comments` -create a new friend connection
+- `POST /api/:commentable_id/comments` -create a new comment
 - `DELETE /api/comments/:id` -delete a comment
-
-## `Maps`
-- `GET /google_maps_api`
