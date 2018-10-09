@@ -28,7 +28,7 @@
 - `PATCH /api/workouts/:id` -update a workout
 
 ## `friends`
-- `GET /api/friends/` -grab all the friends
+- `GET /api/:user_id/friends/` -grab all the friends
 - `POST /api/:user_id/friends` -create a new friend connection
 - `DELETE /api/friends/:id` -delete a friend connection
 
