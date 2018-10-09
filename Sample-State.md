@@ -2,6 +2,20 @@
 
 ```javascript
   {
+    sessions: {
+      id: 1
+    }
+    errors: {
+      session_errors: ['Invalid Credentials'],
+      user_errors: [],
+      route_errors: [],
+      workout_errors: [],
+      friend_errors: [],
+      comment_errors: []
+    }
+    ui: {
+      loading_map: true
+    }
     entities: {
       users: {
         1: {
@@ -25,7 +39,7 @@
       routes: {
         3: {
           id: 3,
-          creator_id: 1,
+          creatorId: 1,
           location: 'Madison',
           map: 234,
           distance: 2301
@@ -35,29 +49,31 @@
       workouts: {
         1: {
           id: 1,
-          user_id: 1,
-          start_time: 16:30,
+          userId: 1,
+          startTime: 16:30,
           duration: 234,
-          route_id: 3
+          routeId: 3
       },
 
       friends: {
         1: {
           id: 1,
-          friend1_id: 1,
-          friend2_id: 2
+          friend1Id: 1,
+          friend2Id: 2
         }
       },
       
       comments: {
         1: {
           id: 1,
-          user_id: 1,
-          commentable_type: 'route',
-          commentable_id: 3,
+          userId: 1,
+          commentableType: 'route',
+          commentableId: 3,
           body: 'Nice route!'
         }
       }
     }
+
   }
 ```
+
