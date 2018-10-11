@@ -15,7 +15,7 @@
 ## `routes`
 - `GET /api/routes` -all routes for route index page
 - `GET /api/:user_id/routes` -all routes for the current user
- `GET /api/routes/:id` -route show page
+- `GET /api/routes/:id` -route show page
 - `POST /api/routes` -create a route
 - `DELETE /api/routes/:id` -delete a route
 - `PATCH /api/routes/:id` -update a route
