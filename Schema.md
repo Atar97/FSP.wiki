@@ -26,9 +26,9 @@
 | :-------------|:--------- | :------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `creator_id`    | integer   | not null, indexed, foreign key |
-| `location`      | string    | not null                       |
-| `map`           | ?         | not null                       |
+| `city`          | string    | not null                       |
 | `distance`      | integer   | not null                       |
+| `name`          | string    | not null                       |
 | `created_at`	  | datetime  | not null                       |
 | `updated_at`	  | datetime  | not null                       |
 
